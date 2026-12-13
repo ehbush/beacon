@@ -1,0 +1,12 @@
+.git
+.github
+data
+config
+beacon
+config.yaml
+auth.json
+*.db*
+.env
+.env.*
+*.pem
+*.key

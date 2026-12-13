@@ -1,0 +1,40 @@
+# build output
+/beacon
+/dist/
+
+# Instance data never belongs in the code repo: your shortcuts, password
+# hash, session secret, webhook tokens and check history live in the
+# mounted /config and /data volumes.
+/data/
+/config/
+config.yaml
+config.yml
+config.*.yaml
+auth.json
+state.json
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite*
+*.bak
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+compose.override.yaml
+docker-compose.override.yml
+
+# editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+*.tmp
